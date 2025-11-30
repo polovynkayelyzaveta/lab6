@@ -14,6 +14,7 @@ echo "<p><strong>Ваш браузер:</strong> " . $_SERVER['HTTP_USER_AGENT']
 
 echo "<hr>";
 
-// 4. Повна інформація про PHP (тут можна буде перевірити, чи працює mysqli)
+// 4. Повна інформація про PHP 
 phpinfo();
+
 ?>
